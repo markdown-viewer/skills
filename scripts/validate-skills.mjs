@@ -351,6 +351,8 @@ const GOAL_KEYWORDS = [
   // `architecture` anchors `system-architecture`; without it the trigger surface never mentioned the
   // one domain whose figures are drawn as HTML pages, which is how it stayed invisible to routing.
   'architecture',
+  // `wireframe` anchors `interface-showcase`, the second HTML-drawn domain.
+  'wireframe',
   // C — infrastructure & governance
   'cloud', 'Kubernetes', 'ETL', 'network', 'security', 'IAM', 'ArchiMate', 'org chart', 'hiring',
   // D — knowledge & expression

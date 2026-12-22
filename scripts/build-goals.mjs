@@ -151,6 +151,10 @@ const NOTES = {
     order: 'Decide what the figure is *about* first — the layers, the zones, the order, or the calls. Then pick the shape that carries it: a stack, a nesting, a row, a grid, or a connector overlay.',
     anti: ['Arrows on top of containment → nesting already means reachability; pick one', 'Diagonal or curved connectors → right angles only, or it reads as a sketch', 'Equal-weight cards for a system with a clear hierarchy → use a stack', 'Using colour alone for tier or health → the tier is an edge, the health is a chip with words'],
   },
+  'interface-showcase': {
+    order: 'Start with the screen overview (what is in scope), then the per-screen demos in plan order, then the walkthrough that connects them; phases, roles, before/after and states are variations on the same kit.',
+    anti: ['A different shell or sidebar on every screen → reuse one screen kit and one theme across the whole plan', 'A screen demo with no ID and no frame header → exports rasterise, so the figure must name itself', 'Native form controls or interactive states inside a demo → draw controls with divs and show states as separate panels', 'Scope notes that live only inside the figure → keep them in the prose as well'],
+  },
 };
 
 const ENGINE_LINE = {
@@ -158,7 +162,7 @@ const ENGINE_LINE = {
   vega: '`vega` / `vega-lite` — statistical views where the data needs transforms',
   echarts: '`echarts` — report-grade charts and dashboards',
   infographic: '`infographic` — template-driven boards, sequences and comparisons',
-  'html-css': 'HTML/CSS — system architecture diagrams, cards and page-level layouts (no fence)',
+  'html-css': 'HTML/CSS — system architecture diagrams, cards, page layouts and interface demos (no fence)',
 };
 
 const byDomain = new Map();
@@ -259,6 +263,7 @@ function readmeFor(domain) {
     'catalogues-and-inventories': 'Readers looking up what we offer, support or standardise on.',
     'customer-and-partner-comms': 'External audiences receiving a brief, story or bulletin.',
     'system-architecture': 'Architects and engineers showing a whole system on one page.',
+    'interface-showcase': 'Authors and reviewers of a development plan, spec or acceptance doc showing what each screen of the planned software will look like.',
     'theme-and-tone': 'Authors choosing how a figure should look for the medium it will be read in — print, projection, low vision, long-form.',
   };
   return README[domain] ?? '';

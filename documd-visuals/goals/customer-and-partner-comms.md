@@ -20,7 +20,7 @@ Outbound documents need a headline, a proof point and a next step — in that or
 
 ## Engines in this goal
 
-- HTML/CSS — system architecture diagrams, cards and page-level layouts (no fence)
+- HTML/CSS — system architecture diagrams, cards, page layouts and interface demos (no fence)
 
 Details, limits and anti-patterns: [`../engines/html-css.md`](../engines/html-css.md).
 

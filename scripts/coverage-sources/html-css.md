@@ -36,12 +36,29 @@ are defined by reader and use (not by template), the library is not shipped:
 Recoverable from git history if ever needed: `git show HEAD:infocard/layouts/<name>.md`,
 `git show HEAD:architecture/styles/<name>.md`.
 
-## Two jobs, one tool
+## Three jobs, one tool
 
 | Job | Where the examples live |
 |---|---|
 | Content artefact — one page that settles one question | `internal-documents/`, `customer-and-partner-comms/`, `catalogues-and-inventories/`, `incident-management/incident-review-card` |
 | System architecture — the whole system on one page | `system-architecture/` — seven shapes: `layered-with-wings` (the default), `layer-stack`, `operations-overview`, `nested-zones`, `pipeline-stages`, `request-paths`, `service-catalog` |
+| Interface demo — planned screens in a development plan or spec | `interface-showcase/` — seven scenarios: single screen (`order-list-screen`, `profile-screen-wireframe`), inventory (`release-screen-overview`), walkthrough (`order-creation-walkthrough`, `onboarding-wizard-walkthrough`), phases (`phased-release-screens`), roles (`admin-and-member-views`), before/after (`legacy-to-new-order-screen`), states (`order-list-states`) |
+
+## Interface demo coverage (2026-12)
+
+| Unit | Disposition | Evidence / example |
+|---|---|---|
+| Single screen demo — frame header, app shell, table screen | kept | `interface-showcase/order-list-screen` |
+| Wireframe fidelity — phone frame, placeholder bars | kept | `interface-showcase/profile-screen-wireframe` |
+| Screen overview — release inventory grouped by module | kept | `interface-showcase/release-screen-overview` |
+| Screen walkthrough — numbered step strip | kept | `interface-showcase/order-creation-walkthrough`, `interface-showcase/onboarding-wizard-walkthrough` |
+| Phase screens — milestone grouping with a deferred style | kept | `interface-showcase/phased-release-screens` |
+| Role views — same screen by permission level | kept | `interface-showcase/admin-and-member-views` |
+| Before / after — current vs proposed with change marks | kept | `interface-showcase/legacy-to-new-order-screen` |
+| Screen states — default, empty, loading, error | kept | `interface-showcase/order-list-states` |
+| Annotated handoff spec, component anatomy, responsive breakpoints | deferred | design-delivery artefacts for a future design domain, not plan demos |
+| Clickable / animated prototype | excluded | no JS, hover or animation; states are drawn side by side |
+| Dark UI shell | excluded | every theme is a light ground; the contract ships no dark page |
 
 ## Export boundary (verified)
 

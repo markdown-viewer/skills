@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "frozen": "2026-09-25",
+  "frozen": "2026-12-22",
   "metaClusters": {
     "A": "data & metrics",
     "B": "process & systems",
@@ -915,6 +915,58 @@
         {
           "engine": "infographic",
           "file": "examples/engineering-operations/shift-handover-timeline.md"
+        }
+      ],
+      "F": 3,
+      "R": 3,
+      "D": 5,
+      "C": 5,
+      "X": 4,
+      "W": 3.75,
+      "tier": "T1"
+    },
+    {
+      "id": "interface-showcase/screen-showcase",
+      "domain": "interface-showcase",
+      "meta": "B",
+      "intent": "screen showcase",
+      "engines": [
+        "html-css"
+      ],
+      "examples": [
+        {
+          "engine": "html-css",
+          "file": "examples/interface-showcase/order-list-screen.md"
+        },
+        {
+          "engine": "html-css",
+          "file": "examples/interface-showcase/profile-screen-wireframe.md"
+        }
+      ],
+      "F": 3,
+      "R": 3,
+      "D": 5,
+      "C": 5,
+      "X": 4,
+      "W": 3.75,
+      "tier": "T1"
+    },
+    {
+      "id": "interface-showcase/screen-walkthrough",
+      "domain": "interface-showcase",
+      "meta": "B",
+      "intent": "screen walkthrough",
+      "engines": [
+        "html-css"
+      ],
+      "examples": [
+        {
+          "engine": "html-css",
+          "file": "examples/interface-showcase/order-creation-walkthrough.md"
+        },
+        {
+          "engine": "html-css",
+          "file": "examples/interface-showcase/onboarding-wizard-walkthrough.md"
         }
       ],
       "F": 3,
@@ -2103,6 +2155,116 @@
         {
           "engine": "infographic",
           "file": "examples/incident-management/bug-triage-filters.md"
+        }
+      ],
+      "F": 2,
+      "R": 3,
+      "D": 5,
+      "C": 5,
+      "X": 4,
+      "W": 3.45,
+      "tier": "T1"
+    },
+    {
+      "id": "interface-showcase/before-after-redesign",
+      "domain": "interface-showcase",
+      "meta": "B",
+      "intent": "before after redesign",
+      "engines": [
+        "html-css"
+      ],
+      "examples": [
+        {
+          "engine": "html-css",
+          "file": "examples/interface-showcase/legacy-to-new-order-screen.md"
+        }
+      ],
+      "F": 2,
+      "R": 3,
+      "D": 5,
+      "C": 5,
+      "X": 4,
+      "W": 3.45,
+      "tier": "T1"
+    },
+    {
+      "id": "interface-showcase/phase-screens",
+      "domain": "interface-showcase",
+      "meta": "B",
+      "intent": "phase screens",
+      "engines": [
+        "html-css"
+      ],
+      "examples": [
+        {
+          "engine": "html-css",
+          "file": "examples/interface-showcase/phased-release-screens.md"
+        }
+      ],
+      "F": 2,
+      "R": 3,
+      "D": 5,
+      "C": 5,
+      "X": 4,
+      "W": 3.45,
+      "tier": "T1"
+    },
+    {
+      "id": "interface-showcase/role-views",
+      "domain": "interface-showcase",
+      "meta": "B",
+      "intent": "role views",
+      "engines": [
+        "html-css"
+      ],
+      "examples": [
+        {
+          "engine": "html-css",
+          "file": "examples/interface-showcase/admin-and-member-views.md"
+        }
+      ],
+      "F": 2,
+      "R": 3,
+      "D": 5,
+      "C": 5,
+      "X": 4,
+      "W": 3.45,
+      "tier": "T1"
+    },
+    {
+      "id": "interface-showcase/screen-overview",
+      "domain": "interface-showcase",
+      "meta": "B",
+      "intent": "screen overview",
+      "engines": [
+        "html-css"
+      ],
+      "examples": [
+        {
+          "engine": "html-css",
+          "file": "examples/interface-showcase/release-screen-overview.md"
+        }
+      ],
+      "F": 2,
+      "R": 3,
+      "D": 5,
+      "C": 5,
+      "X": 4,
+      "W": 3.45,
+      "tier": "T1"
+    },
+    {
+      "id": "interface-showcase/screen-states",
+      "domain": "interface-showcase",
+      "meta": "B",
+      "intent": "screen states",
+      "engines": [
+        "html-css"
+      ],
+      "examples": [
+        {
+          "engine": "html-css",
+          "file": "examples/interface-showcase/order-list-states.md"
         }
       ],
       "F": 2,

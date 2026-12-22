@@ -48,7 +48,7 @@ const ENGINES = {
   infographic: { file: 'infographic.md', runtime: () => `\`@antv/infographic\` ${installedVersion('@antv/infographic')}` },
   'html-css': {
     file: 'html-css.md',
-    runtime: () => 'the document renderer plus the page-skeleton and connector patterns in the engine reference',
+    runtime: () => 'the document renderer plus the page, interface and connector patterns in the engine reference',
   },
 };
 

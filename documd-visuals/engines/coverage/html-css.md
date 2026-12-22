@@ -1,7 +1,7 @@
 # html-css coverage ledger
 
 > Generated from `catalog/scenarios.json` plus the curated unit table for this engine.
-> Runtime: the document renderer plus the page-skeleton and connector patterns in the engine reference. Last generated: 2026-09-22.
+> Runtime: the document renderer plus the page, interface and connector patterns in the engine reference. Last generated: 2026-12-22.
 
 **Units** record what this engine does with each unit of its official documentation — kept, or
 excluded with the reason. **Examples by goal** is collected from the catalog, so every link below is
@@ -45,12 +45,29 @@ are defined by reader and use (not by template), the library is not shipped:
 Recoverable from git history if ever needed: `git show HEAD:infocard/layouts/<name>.md`,
 `git show HEAD:architecture/styles/<name>.md`.
 
-## Two jobs, one tool
+## Three jobs, one tool
 
 | Job | Where the examples live |
 |---|---|
 | Content artefact — one page that settles one question | [internal-documents](../../goals/internal-documents.md), [customer-and-partner-comms](../../goals/customer-and-partner-comms.md), [catalogues-and-inventories](../../goals/catalogues-and-inventories.md), [incident-review-card](../../examples/incident-management/incident-review-card.md) |
 | System architecture — the whole system on one page | [system-architecture](../../goals/system-architecture.md) — seven shapes: `layered-with-wings` (the default), `layer-stack`, `operations-overview`, `nested-zones`, `pipeline-stages`, `request-paths`, `service-catalog` |
+| Interface demo — planned screens in a development plan or spec | [interface-showcase](../../goals/interface-showcase.md) — seven scenarios: single screen (`order-list-screen`, `profile-screen-wireframe`), inventory (`release-screen-overview`), walkthrough (`order-creation-walkthrough`, `onboarding-wizard-walkthrough`), phases (`phased-release-screens`), roles (`admin-and-member-views`), before/after (`legacy-to-new-order-screen`), states (`order-list-states`) |
+
+## Interface demo coverage (2026-12)
+
+| Unit | Disposition | Evidence / example |
+|---|---|---|
+| Single screen demo — frame header, app shell, table screen | kept | [order-list-screen](../../examples/interface-showcase/order-list-screen.md) |
+| Wireframe fidelity — phone frame, placeholder bars | kept | [profile-screen-wireframe](../../examples/interface-showcase/profile-screen-wireframe.md) |
+| Screen overview — release inventory grouped by module | kept | [release-screen-overview](../../examples/interface-showcase/release-screen-overview.md) |
+| Screen walkthrough — numbered step strip | kept | [order-creation-walkthrough](../../examples/interface-showcase/order-creation-walkthrough.md), [onboarding-wizard-walkthrough](../../examples/interface-showcase/onboarding-wizard-walkthrough.md) |
+| Phase screens — milestone grouping with a deferred style | kept | [phased-release-screens](../../examples/interface-showcase/phased-release-screens.md) |
+| Role views — same screen by permission level | kept | [admin-and-member-views](../../examples/interface-showcase/admin-and-member-views.md) |
+| Before / after — current vs proposed with change marks | kept | [legacy-to-new-order-screen](../../examples/interface-showcase/legacy-to-new-order-screen.md) |
+| Screen states — default, empty, loading, error | kept | [order-list-states](../../examples/interface-showcase/order-list-states.md) |
+| Annotated handoff spec, component anatomy, responsive breakpoints | deferred | design-delivery artefacts for a future design domain, not plan demos |
+| Clickable / animated prototype | excluded | no JS, hover or animation; states are drawn side by side |
+| Dark UI shell | excluded | every theme is a light ground; the contract ships no dark page |
 
 ## Export boundary (verified)
 
@@ -65,7 +82,7 @@ Recoverable from git history if ever needed: `git show HEAD:infocard/layouts/<na
 
 ## Examples by goal
 
-24 examples across 9 goal domains.
+33 examples across 10 goal domains.
 
 ### [system-architecture](../../goals/system-architecture.md)
 
@@ -79,6 +96,18 @@ Recoverable from git history if ever needed: `git show HEAD:infocard/layouts/<na
 | pipeline stages | T1 | [pipeline-stages.md](../../examples/system-architecture/pipeline-stages.md) |
 | request paths | T1 | [request-paths.md](../../examples/system-architecture/request-paths.md) |
 | service catalog | T1 | [service-catalog.md](../../examples/system-architecture/service-catalog.md) |
+
+### [interface-showcase](../../goals/interface-showcase.md)
+
+| Scenario | Tier | Example |
+|---|---|---|
+| screen showcase | T1 | [order-list-screen.md](../../examples/interface-showcase/order-list-screen.md)<br>[profile-screen-wireframe.md](../../examples/interface-showcase/profile-screen-wireframe.md) |
+| screen walkthrough | T1 | [order-creation-walkthrough.md](../../examples/interface-showcase/order-creation-walkthrough.md)<br>[onboarding-wizard-walkthrough.md](../../examples/interface-showcase/onboarding-wizard-walkthrough.md) |
+| before after redesign | T1 | [legacy-to-new-order-screen.md](../../examples/interface-showcase/legacy-to-new-order-screen.md) |
+| phase screens | T1 | [phased-release-screens.md](../../examples/interface-showcase/phased-release-screens.md) |
+| role views | T1 | [admin-and-member-views.md](../../examples/interface-showcase/admin-and-member-views.md) |
+| screen overview | T1 | [release-screen-overview.md](../../examples/interface-showcase/release-screen-overview.md) |
+| screen states | T1 | [order-list-states.md](../../examples/interface-showcase/order-list-states.md) |
 
 ### [customer-and-partner-comms](../../goals/customer-and-partner-comms.md)
 
@@ -140,9 +169,9 @@ Recoverable from git history if ever needed: `git show HEAD:infocard/layouts/<na
 
 | | |
 |---|---|
-| Examples using this engine | 24 |
-| Goal domains reached | 9 |
-| Scenarios | 24 |
+| Examples using this engine | 33 |
+| Goal domains reached | 10 |
+| Scenarios | 31 |
 | T0 scenarios | 0 |
 
 ## Sources

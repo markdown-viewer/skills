@@ -22,7 +22,7 @@ Reporting structure first, then what each team can cover, then the workforce sha
 ## Engines in this goal
 
 - `echarts` — report-grade charts and dashboards
-- HTML/CSS — system architecture diagrams, cards and page-level layouts (no fence)
+- HTML/CSS — system architecture diagrams, cards, page layouts and interface demos (no fence)
 - `infographic` — template-driven boards, sequences and comparisons
 - `vega` / `vega-lite` — statistical views where the data needs transforms
 

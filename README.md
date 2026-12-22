@@ -3,7 +3,7 @@
 Agent skills for the [docu.md](https://docu.md) Markdown pipeline. One skill package, organised by **what
 the reader wants**, with the rendering engines behind it as implementation references.
 
-**242 verified examples · 183 scenarios · 31 goal domains · 5 engines**, every figure coloured from one of
+**251 verified examples · 190 scenarios · 32 goal domains · 5 engines**, every figure coloured from one of
 **nine themes** defined in `styles/` and generated from a source table, gated by `scripts/check-all.mjs`
 (theme drift · contrast · block render · block coverage · theme usage · structure) plus
 `scripts/verify-examples.mjs` for the full render pass.
@@ -51,12 +51,12 @@ Packages are automatically detected when placed in `.github/skills/` directory.
 ```
 skills/
 ├── documd-visuals/        ← the skill package — the only skill here, and the only thing installed
-│   ├── SKILL.md           ← router: iron rules, 31 goals, capability boundaries
+│   ├── SKILL.md           ← router: iron rules, 32 goals, capability boundaries
 │   ├── converting.md      ← the documd CLI: install, formats, flags, what survives an export
 │   ├── catalog/           ← every scenario: domain, engines, tier, example files
 │   ├── goals/             ← one guide per goal domain
 │   ├── engines/           ← per-engine reference + coverage/ ledgers (units, then examples by goal)
-│   ├── examples/          ← 242 verified examples, grouped by goal domain
+│   ├── examples/          ← 251 verified examples, grouped by goal domain
 │   └── styles/            ← palette.md (the contract) + themes/<theme>.md (values + a block per engine)
 ├── research/              ← engine dossiers: coverage ledgers + verification notes (repo-only, never shipped)
 └── scripts/               ← repo-level gates (not shipped)
@@ -73,7 +73,7 @@ exactly one skill, `documd-visuals`.
 
 ### How a request is routed
 
-1. `SKILL.md` matches the reader's intent to one of **31 goal domains**, grouped into four meta-clusters:
+1. `SKILL.md` matches the reader's intent to one of **32 goal domains**, grouped into four meta-clusters:
    data & metrics · process & systems · infrastructure & governance · knowledge & expression.
 2. `goals/<domain>.md` lists that domain's scenarios with the example files that implement them.
 3. `engines/<engine>.md` covers the chosen engine's limits and anti-patterns.
@@ -83,7 +83,7 @@ exactly one skill, `documd-visuals`.
 | Meta cluster | Domains |
 |---|---|
 | A — data & metrics | service-reliability · ops-monitoring · delivery-throughput · goal-and-status-reporting · product-metrics · business-reporting · go-to-market · cost-and-budget · data-exploration |
-| B — process & systems | engineering-operations · incident-management · process-and-workflow · software-design · software-behaviour · dependencies-and-relations · system-architecture |
+| B — process & systems | engineering-operations · incident-management · process-and-workflow · software-design · software-behaviour · dependencies-and-relations · system-architecture · interface-showcase |
 | C — infrastructure & governance | cloud-architecture · data-platform · network-topology · security-and-compliance · enterprise-architecture · organization-and-roles · people-and-hiring |
 | D — knowledge & expression | knowledge-and-outline · planning-and-roadmap · migration-and-rollout · comparison-and-selection · internal-documents · catalogues-and-inventories · customer-and-partner-comms |
 
@@ -97,7 +97,7 @@ exactly one skill, `documd-visuals`.
 | `vega` / `vega-lite` | vega 6.4.0 / vega-lite 6.4.3 | charts that need data transforms, faceting, statistics |
 | `echarts` | echarts 6.1.0 | report-grade charts, dashboards, gauges, annotations |
 | `infographic` | @antv/infographic 0.2.20 | template-driven infographics: roadmaps, sequences, comparisons |
-| (bare HTML) | built in | system architecture diagrams, cards, memos and page-level layouts |
+| (bare HTML) | built in | system architecture diagrams, cards, memos, page-level layouts and interface demos |
 
 **Anything else is not recommended.** The package documents no other engine, and new content uses the
 five above; the one place the excluded names are listed is the `SKILL.md` description, so an agent
@@ -193,7 +193,7 @@ the full render pass. All must exit 0.
 ### Adding an example
 
 1. Write `documd-visuals/examples/<domain>/<scenario>.md` in the standard shape:
-   *Best for / Avoid when / Answers* → the fenced block → *Data Shape / Key Options / Pitfalls /
+   *Best for / Avoid when / Answers* → the fenced block or bare HTML figure → *Data Shape / Key Options / Pitfalls /
    Alternatives* → a `<!-- source: … -->` line.
 2. Add a row to `catalog/scenarios.tsv`: `domain <TAB> scenario <TAB> engine <TAB> file`.
 3. `node scripts/build-catalog.mjs --apply && node scripts/build-goals.mjs`.

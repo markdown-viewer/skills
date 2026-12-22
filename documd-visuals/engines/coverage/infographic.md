@@ -1,7 +1,7 @@
 # infographic coverage ledger
 
 > Generated from `catalog/scenarios.json` plus the curated unit table for this engine.
-> Runtime: `@antv/infographic` 0.2.20. Last generated: 2026-09-22.
+> Runtime: `@antv/infographic` 0.2.20. Last generated: 2026-12-22.
 
 **Units** record what this engine does with each unit of its official documentation — kept, or
 excluded with the reason. **Examples by goal** is collected from the catalog, so every link below is
@@ -14,11 +14,11 @@ resolvable from this file.
 | `chart-*` | 5 | 11 | 11 |
 | `compare-*` | 3 | 17 | 9 |
 | `hierarchy-*` | 1 | 2 | 2 |
-| `list-*` | 8 | 29 | 27 |
+| `list-*` | 8 | 29 | 26 |
 | `quadrant-*` | 1 | 3 | 3 |
-| `relation-*` | 2 | 4 | 4 |
+| `relation-*` | 2 | 4 | 2 |
 | `sequence-*` | 18 | 47 | 31 |
-| **total** | **42** | **113** | **88** |
+| **total** | **42** | **113** | **85** |
 
 ## Structures
 
@@ -94,11 +94,11 @@ resolvable from this file.
 | `l-corner-card` | 1 | yes |
 | `progress-card` | 1 | yes |
 | `ribbon-card` | 1 | yes |
-| `simple-circle-node` | 1 | yes |
+| `simple-circle-node` | 1 | — |
 | `simple-vertical-arrow` | 1 | yes |
 | `vertical-icon-arrow` | 1 | yes |
 
-**88 of 113 templates** are demonstrated by an example. The remainder are item-style
+**85 of 113 templates** are demonstrated by an example. The remainder are item-style
 permutations of a structure that already has one, so they add no new reading.
 
 ## Examples by goal

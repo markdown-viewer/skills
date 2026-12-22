@@ -22,7 +22,7 @@ Sequences for the story, timelines for dates, Gantt for overlap and dependencies
 
 ## Engines in this goal
 
-- HTML/CSS — system architecture diagrams, cards and page-level layouts (no fence)
+- HTML/CSS — system architecture diagrams, cards, page layouts and interface demos (no fence)
 - `infographic` — template-driven boards, sequences and comparisons
 - `plantuml` — diagrams with icon families and UML/ArchiMate/BPMN semantics
 - `vega` / `vega-lite` — statistical views where the data needs transforms

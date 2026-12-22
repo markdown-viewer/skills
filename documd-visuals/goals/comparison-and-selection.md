@@ -23,7 +23,7 @@ Quadrants to sort, two-sided folds for trade-offs, scorecards when the decision 
 
 ## Engines in this goal
 
-- HTML/CSS — system architecture diagrams, cards and page-level layouts (no fence)
+- HTML/CSS — system architecture diagrams, cards, page layouts and interface demos (no fence)
 - `infographic` — template-driven boards, sequences and comparisons
 
 Details, limits and anti-patterns: [`../engines/html-css.md`](../engines/html-css.md) · [`../engines/infographic.md`](../engines/infographic.md).

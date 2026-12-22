@@ -23,7 +23,7 @@ Boundaries and layers first (zero trust, baseline), then the threat model, then 
 
 ## Engines in this goal
 
-- HTML/CSS — system architecture diagrams, cards and page-level layouts (no fence)
+- HTML/CSS — system architecture diagrams, cards, page layouts and interface demos (no fence)
 - `infographic` — template-driven boards, sequences and comparisons
 - `plantuml` — diagrams with icon families and UML/ArchiMate/BPMN semantics
 

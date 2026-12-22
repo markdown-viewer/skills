@@ -22,7 +22,7 @@ Runbooks and escalation paths are the process; triage filters and change control
 ## Engines in this goal
 
 - `echarts` — report-grade charts and dashboards
-- HTML/CSS — system architecture diagrams, cards and page-level layouts (no fence)
+- HTML/CSS — system architecture diagrams, cards, page layouts and interface demos (no fence)
 - `infographic` — template-driven boards, sequences and comparisons
 
 Details, limits and anti-patterns: [`../engines/echarts.md`](../engines/echarts.md) · [`../engines/html-css.md`](../engines/html-css.md) · [`../engines/infographic.md`](../engines/infographic.md).

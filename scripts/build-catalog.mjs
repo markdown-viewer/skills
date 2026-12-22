@@ -38,6 +38,7 @@ const META = {
   'software-behaviour': 'B',
   'dependencies-and-relations': 'B',
   'system-architecture': 'B',
+  'interface-showcase': 'B',
   // C — infrastructure & governance
   'cloud-architecture': 'C',
   'data-platform': 'C',
@@ -89,6 +90,7 @@ const DOMAIN_README = {
   'customer-and-partner-comms': 'External audiences receiving a brief, story or bulletin.',
   'theme-and-tone': 'Authors choosing how a figure should look for the medium it will be read in — print, projection, low vision, long-form.',
   'system-architecture': 'Architects and engineers showing a whole system on one page — its layers, its zones, its services, and how they reach each other.',
+  'interface-showcase': 'Authors and reviewers of a development plan, spec or acceptance doc showing what each screen of the planned software will look like.',
 };
 
 

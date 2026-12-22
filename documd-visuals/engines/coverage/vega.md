@@ -1,7 +1,7 @@
 # vega coverage ledger
 
 > Generated from `catalog/scenarios.json` plus the curated unit table for this engine.
-> Runtime: vega 6.4.0 + vega-lite 6.4.3. Last generated: 2026-09-21.
+> Runtime: vega 6.4.0 + vega-lite 6.5.0. Last generated: 2026-12-22.
 
 **Units** record what this engine does with each unit of its official documentation — kept, or
 excluded with the reason. **Examples by goal** is collected from the catalog, so every link below is

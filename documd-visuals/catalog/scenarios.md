@@ -2,12 +2,12 @@
 
 > Generated from `catalog/scenarios.tsv` — edit the TSV, not this file.
 
-**242 examples · 183 scenarios · 31 domains.**
+**251 examples · 190 scenarios · 32 domains.**
 
 | Tier | Count |
 |---|---|
 | T0 | 20 |
-| T1 | 85 |
+| T1 | 92 |
 | T2 | 78 |
 | T3 | 0 |
 
@@ -150,6 +150,18 @@
 | oncall coverage | infographic | T1 | 3.45 | `engineering-operations/oncall-coverage-wheel.md` |
 | ops checklist | infographic | T1 | 3.45 | `engineering-operations/daily-ops-checklist-columns.md` |
 | standup | infographic | T1 | 3.45 | `engineering-operations/sprint-standup-talking-points.md` |
+
+### `interface-showcase`
+
+| Scenario | Engines | Tier | W | Example |
+|---|---|---|---|---|
+| screen showcase | html-css | T1 | 3.75 | `interface-showcase/order-list-screen.md`<br>`interface-showcase/profile-screen-wireframe.md` |
+| screen walkthrough | html-css | T1 | 3.75 | `interface-showcase/order-creation-walkthrough.md`<br>`interface-showcase/onboarding-wizard-walkthrough.md` |
+| before after redesign | html-css | T1 | 3.45 | `interface-showcase/legacy-to-new-order-screen.md` |
+| phase screens | html-css | T1 | 3.45 | `interface-showcase/phased-release-screens.md` |
+| role views | html-css | T1 | 3.45 | `interface-showcase/admin-and-member-views.md` |
+| screen overview | html-css | T1 | 3.45 | `interface-showcase/release-screen-overview.md` |
+| screen states | html-css | T1 | 3.45 | `interface-showcase/order-list-states.md` |
 
 ### `process-and-workflow`
 

@@ -6,50 +6,47 @@ compatibility: >
   nothing to pre-render, build or install. Export to html / epub / docx / pdf is optional and needs
   Node 18+ and Chrome/Chromium, via `npx @markdown-viewer/documd`.
 description: >
-  Create text-driven visuals in Markdown: charts, diagrams, cards, architecture and page layouts.
-  Charts and analytical views (bar, line, pie, heatmap, correlation, regression); reliability and
-  operations (latency, incident, throughput, cycle time, OKR, standup, on-call); product and finance
-  (funnel, retention, revenue, budget); process and workflow (approval, BPMN); software design and
-  behaviour (class, state machine, sequence, C4); dependencies and impact (dependency graph, ER, causality);
-  system architecture as HTML (layer stack, wings, zones, topology, service catalogue, request
-  paths); infrastructure (cloud, Kubernetes, ETL, network, security, IAM, compliance); governance and people
-  (ArchiMate, org chart, hiring); knowledge and planning (mind map, roadmap, Gantt, migration); documents
-  (comparison, SWOT, memo, policy, catalogue, case study). Use when a document needs a diagram, chart or
-  card. Figures render live. Not for slide decks or math notation. Not recommended: mermaid / canvas /
-  drawio / dot.
+  Create text-driven visuals in Markdown: charts, diagrams, cards, architecture, layouts and interface demos.
+  Charts (bar, line, pie, heatmap, correlation); reliability, operations (latency, incident, throughput,
+  cycle time, OKR, standup, on-call); finance (funnel, retention, revenue, budget); process and workflow
+  (approval, BPMN); software design (class, state machine, sequence, C4); dependencies (dependency graph,
+  ER, causality); system architecture as HTML (layers, wings, zones, topology, catalogue); interface
+  demos as HTML (wireframe, mockup, prototype, screens, overview, walkthrough, phases, roles, before/after,
+  states); infrastructure (cloud, Kubernetes, ETL, network, security, IAM); people (ArchiMate,
+  org chart, hiring); planning (mind map, roadmap, Gantt, migration); documents (comparison, SWOT,
+  memo, policy, catalogue, case study). Use when a document needs a diagram, chart, card or screen.
+  Figures render live. Not for slide decks or math notation. Not recommended: mermaid / canvas / drawio /
+  dot.
 ---
 
 # documd visuals
 
-Routing for every diagram, chart, card and layout this document pipeline can render.
+Routing for every diagram, chart, card, layout and interface demo this pipeline renders.
 
 **Figures are text, in place.** A fence (`plantuml` · `vega` · `echarts` · `infographic`) or bare HTML
-written into the Markdown *is* the figure: the viewer draws it live, the block stays editable, and nothing
-is pre-rendered, built or exported first. `documd` is optional — export and verification only.
+in the Markdown *is* the figure: the viewer draws it live, the block stays editable; nothing is
+pre-rendered, built or exported first. `documd` is optional — export and verification only.
 
 ## Iron rules
 
 1. **Allowed fences** — `plantuml` / `puml` · `vega` · `vega-lite` · `echarts` · `infographic`,
-   plus **bare HTML** — which is how system architecture diagrams, cards and page layouts are drawn.
-2. **Nothing outside that list.** A fence the list does not name is a bug, not a lesser option —
-   there is no second-tier engine.
-3. **One diagram per fence.** Do not put two engines in one block, and never nest fences.
-4. **HTML is bare, never ` ```html `** — a fenced block becomes an image. Start from a real file rather
-   than inventing one: [`layered-with-wings.md`](examples/system-architecture/layered-with-wings.md) for a
-   system, [`executive-brief-summary.md`](examples/internal-documents/executive-brief-summary.md) for a card.
-5. **Inline the data.** `vega` / `vega-lite` / `echarts` must carry their own `values` / `series` data;
-   external URLs are unreliable on the export path.
-6. **State the reading in the copy.** Every figure answers one question — put it in the prose or the
-   block's `title`.
-7. **Pick a theme, then colour from it.** Colours come from one of the themes indexed in
-   [`styles/palette.md`](styles/palette.md); copy that theme's block for your engine and take every
-   value from it — a hex picked by hand, or two themes in one figure, is a bug. Charts pass the
-   categorical ramp in order; cards use one accent plus neutrals.
+   plus **bare HTML** — how system architecture, cards, page layouts and interface demos are drawn.
+2. **Nothing outside that list** — a fence it does not name is a bug, not a lesser option.
+3. **One diagram per fence.** Never two engines in one block, never nest fences.
+4. **HTML is bare, never ` ```html `** — a fenced block becomes an image. Start from a real file:
+   [`layered-with-wings.md`](examples/system-architecture/layered-with-wings.md) for a system,
+   [`order-list-screen.md`](examples/interface-showcase/order-list-screen.md) for a screen.
+5. **Inline the data.** `vega` / `vega-lite` / `echarts` must carry their own `values` / `series`;
+   external URLs are unreliable on export.
+6. **State the reading in the copy.** Every figure answers one question — put it in the prose or its `title`.
+7. **Pick a theme, then colour from it.** Colours come from one of the themes in
+   [`styles/palette.md`](styles/palette.md); copy that theme's block and take every value from it — a
+   hand-picked hex, or two themes in one figure, is a bug. Charts pass the categorical ramp in order;
+   cards use one accent plus neutrals.
 
 ## Route by goal
 
-Find the reader's goal, open the goal guide, pick an example. Engines are suggestions; the guide and
-examples are authoritative.
+Find the reader's goal, open the guide, pick an example. Engines are suggestions; the guide decides.
 
 ### A — data & metrics
 
@@ -76,6 +73,7 @@ examples are authoritative.
 | software-behaviour | state machine · lifecycle · sequence · interaction · messaging · event flow · EIP · deployment | plantuml | [goals/software-behaviour.md](goals/software-behaviour.md) |
 | dependencies-and-relations | dependency · call graph · impact analysis · coupling · ownership · causality · fishbone | plantuml vega echarts infographic | [goals/dependencies-and-relations.md](goals/dependencies-and-relations.md) |
 | system-architecture | system architecture · layer stack · zones · pipeline stages · service catalog · request path · connectors | html-css | [goals/system-architecture.md](goals/system-architecture.md) |
+| interface-showcase | screen · wireframe · mockup · prototype · UI · screen overview · screen walkthrough · phase screens · role views · before and after · screen states | html-css | [goals/interface-showcase.md](goals/interface-showcase.md) |
 
 ### C — infrastructure & governance
 
@@ -106,11 +104,11 @@ examples are authoritative.
 
 | Engine | Reach for it when | Look elsewhere when |
 |---|---|---|
-| `plantuml` | UML/ArchiMate/BPMN semantics, **brand and device icons** (9,514 stencils), or a relationship graph that should lay itself out | It is a chart |
-| `vega` / `vega-lite` | The data needs work first — join, window, fold, regression, density, facets, small multiples | One polished chart with heavy styling (`echarts`) |
+| `plantuml` | UML/ArchiMate/BPMN semantics, **brand/device icons** (9,514 stencils), or a graph that lays itself out | It is a chart |
+| `vega` / `vega-lite` | Data needs work first — join, window, fold, regression, density, facets, small multiples | One polished chart with heavy styling (`echarts`) |
 | `echarts` | Report-grade chart or KPI dashboard: axes, series, thresholds, annotations, gauges | The data must be transformed first |
 | `infographic` | A designed-looking board: roadmap, timeline, checklist, comparison, quadrant, knowledge map | Axes, several series or statistical shapes (`echarts`) |
-| HTML/CSS | Cards, memos, overviews, page-level layouts | Another engine already renders that diagram |
+| HTML/CSS | Cards, memos, overviews, page layouts, interface demos | Another engine already renders that diagram |
 
 Details, limits and pitfalls: [`plantuml`](engines/plantuml.md) ·
 [`echarts`](engines/echarts.md) · [`vega`](engines/vega.md) · [`infographic`](engines/infographic.md) ·
@@ -127,32 +125,31 @@ These are **not possible**; pick the fallback instead of retrying.
 | `dataset.transform` in ECharts (throws `RangeError` in 6.1.0) | sort and derive upstream, then `dataset.source` |
 | Functions in an `echarts` option (parsed as JSON) | template strings (`"{c}%"`), per-item label objects |
 | External data or images (`data.url`, remote URLs) | inline `values`, data URLs |
-| PlantUML WBS / Salt / Timing / ditaa / JSON / YAML / EBNF / nwdiag / SDL / math (parse, draw nothing useful) | `@startmindmap`, a boxed rectangle tree, HTML/CSS mockups, or a code fence |
+| PlantUML WBS / Salt / Timing / ditaa / JSON / YAML / EBNF / nwdiag / SDL / math (parse, draw nothing useful) | `@startmindmap`, a boxed rectangle tree, HTML/CSS interface demos, or a code fence |
 | Interactive charts (tooltip, zoom, brush) | annotate directly: labels, thresholds, callouts |
+| Clickable prototype (no JS or hover) | static HTML/CSS screens; states side by side |
 | Icons in `vega` / `echarts` | `plantuml` stencils |
 | Free-form positioning in `infographic` | HTML/CSS for pixel control |
 
 ## Reading a document
 
-To read a document in the browser or in VS Code, install **docu.md Markdown Viewer**:
-<https://docu.md>.
+Read it in the browser or VS Code with **docu.md Markdown Viewer**: <https://docu.md>.
 
 ## Exporting & verifying — optional
 
-Authoring never needs this. The **`documd` CLI** converts a document or a diagram source to a file,
-extracts figures as images, and verifies that blocks render — for when the output is a file. Nothing to
-install: `npx @markdown-viewer/documd in.md out.docx`. Flags, formats and the npm-scope warning:
-[converting.md](converting.md).
+Authoring never needs this. The **`documd` CLI** converts a document or diagram source to a file,
+extracts figures as images and verifies blocks. Nothing to install:
+`npx @markdown-viewer/documd in.md out.docx`. Flags, formats, npm-scope warning: [converting.md](converting.md).
 
 ## When a block does not render
 
-1. Fence in the allowed list? Exactly one block per figure?
-2. Is it a listed anti-pattern in that engine's reference (see **Engine cheat sheet**) — or strict
-   syntax (JSON for `echarts`/`vega`, no empty lines in bare HTML)?
-3. Then switch to the alternative engine the goal guide names; most scenarios have two.
+1. Fence in the allowed list? One block per figure?
+2. An anti-pattern in that engine's reference (see **Engine cheat sheet**), or strict syntax
+   (JSON for `echarts`/`vega`, no empty lines in bare HTML)?
+3. Switch to the goal guide's alternative; most scenarios have two.
 4. Or verify by rendering: `npx @markdown-viewer/documd file.md --assets /tmp/figs`.
 
 ## Where everything lives
 
 [`catalog/scenarios.md`](catalog/scenarios.md) indexes every scenario with its domain, engines, tier and
-example path — start there; then `goals/<domain>.md`, `engines/<engine>.md`, `examples/<domain>/<file>.md`.
+example — start there; then `goals/<domain>.md`, `engines/<engine>.md`, `examples/<domain>/<file>.md`.
